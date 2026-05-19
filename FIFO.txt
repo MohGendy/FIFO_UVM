@@ -1,0 +1,561 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /\top#DUT /SVA
+=== Design Unit: work.FIFO_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      23        23         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\top#DUT /SVA/assert__almostempty_now_Assert
+                     FIFO_sva.sv(187)                   0          1
+/\top#DUT /SVA/assert__almostfull_now_Assert
+                     FIFO_sva.sv(177)                   0          1
+/\top#DUT /SVA/assert__empty_now_Assert
+                     FIFO_sva.sv(167)                   0          1
+/\top#DUT /SVA/assert__full_now_Assert
+                     FIFO_sva.sv(157)                   0          1
+/\top#DUT /SVA/assert__ack_now_Assert
+                     FIFO_sva.sv(147)                   0          1
+/\top#DUT /SVA/assert__of_now_Assert
+                     FIFO_sva.sv(137)                   0          1
+/\top#DUT /SVA/assert__uf_now_Assert
+                     FIFO_sva.sv(127)                   0          1
+/\top#DUT /SVA/assert__flags_now_Assert
+                     FIFO_sva.sv(117)                   0          1
+/\top#DUT /SVA/assert__almostfull_Assert
+                     FIFO_sva.sv(107)                   0          1
+/\top#DUT /SVA/assert__almostempty_Assert
+                     FIFO_sva.sv(97)                    0          1
+/\top#DUT /SVA/assert__full_Assert
+                     FIFO_sva.sv(87)                    0          1
+/\top#DUT /SVA/assert__empty_Assert
+                     FIFO_sva.sv(77)                    0          1
+/\top#DUT /SVA/assert__underFLow_Assert
+                     FIFO_sva.sv(67)                    0          1
+/\top#DUT /SVA/assert__overFLow_Assert
+                     FIFO_sva.sv(57)                    0          1
+/\top#DUT /SVA/assert__ack_Assert
+                     FIFO_sva.sv(47)                    0          1
+/\top#DUT /SVA/assert_data_out
+                     FIFO_sva.sv(16)                    0          1
+/\top#DUT /SVA/assert_wr_ack
+                     FIFO_sva.sv(19)                    0          1
+/\top#DUT /SVA/assert_overflow
+                     FIFO_sva.sv(22)                    0          1
+/\top#DUT /SVA/assert_full
+                     FIFO_sva.sv(25)                    0          1
+/\top#DUT /SVA/assert_empty
+                     FIFO_sva.sv(28)                    0          1
+/\top#DUT /SVA/assert_almostfull
+                     FIFO_sva.sv(31)                    0          1
+/\top#DUT /SVA/assert_almostempty
+                     FIFO_sva.sv(34)                    0          1
+/\top#DUT /SVA/assert_underflow
+                     FIFO_sva.sv(37)                    0          1
+
+Directive Coverage:
+    Directives                      15        15         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\top#DUT /SVA/cover__almostempty_now_Assert 
+                                         FIFO_sva Verilog  SVA  FIFO_sva.sv(190)1579 Covered   
+/\top#DUT /SVA/cover__almostfull_now_Assert 
+                                         FIFO_sva Verilog  SVA  FIFO_sva.sv(180) 814 Covered   
+/\top#DUT /SVA/cover__empty_now_Assert   FIFO_sva Verilog  SVA  FIFO_sva.sv(170)1498 Covered   
+/\top#DUT /SVA/cover__full_now_Assert    FIFO_sva Verilog  SVA  FIFO_sva.sv(160) 940 Covered   
+/\top#DUT /SVA/cover__ack_now_Assert     FIFO_sva Verilog  SVA  FIFO_sva.sv(150)5078 Covered   
+/\top#DUT /SVA/cover__of_now_Assert      FIFO_sva Verilog  SVA  FIFO_sva.sv(140) 584 Covered   
+/\top#DUT /SVA/cover__uf_now_Assert      FIFO_sva Verilog  SVA  FIFO_sva.sv(130) 416 Covered   
+/\top#DUT /SVA/cover__flags_now_Assert   FIFO_sva Verilog  SVA  FIFO_sva.sv(120)9118 Covered   
+/\top#DUT /SVA/cover__almostfull_Assert  FIFO_sva Verilog  SVA  FIFO_sva.sv(110) 239 Covered   
+/\top#DUT /SVA/cover__almostempty_Assert FIFO_sva Verilog  SVA  FIFO_sva.sv(100) 885 Covered   
+/\top#DUT /SVA/cover__full_Assert        FIFO_sva Verilog  SVA  FIFO_sva.sv(90)  323 Covered   
+/\top#DUT /SVA/cover__empty_Assert       FIFO_sva Verilog  SVA  FIFO_sva.sv(80)  109 Covered   
+/\top#DUT /SVA/cover__underFLow_Assert   FIFO_sva Verilog  SVA  FIFO_sva.sv(70)  416 Covered   
+/\top#DUT /SVA/cover__overFLow_Assert    FIFO_sva Verilog  SVA  FIFO_sva.sv(60)  584 Covered   
+/\top#DUT /SVA/cover__ack_Assert         FIFO_sva Verilog  SVA  FIFO_sva.sv(50) 5078 Covered   
+
+=================================================================================
+=== Instance: /\top#DUT 
+=== Design Unit: work.FIFO
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        25        25         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /\top#DUT 
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File FIFO.sv
+------------------------------------IF Branch------------------------------------
+    25                                     11088     Count coming in to IF
+    25              1                       1970     	if (!fifoIF.rst_n) begin
+    30              1                       5677     	else if (fifoIF.wr_en && count < FIFO_DEPTH) begin
+    36              1                       3441     	else begin 
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    38                                      3441     Count coming in to IF
+    38              1                        645     		if (fifoIF.full && fifoIF.wr_en)
+    40              1                       2796     		else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                     11088     Count coming in to IF
+    46              1                       1970         if (!fifoIF.rst_n) begin
+    51              1                       2217     	else if (fifoIF.rd_en && count != 0) begin
+    56              1                       6901         else begin 
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    57                                      6901     Count coming in to IF
+    57              1                        468             if (fifoIF.empty && fifoIF.rd_en)
+    59              1                       6433             else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                     10161     Count coming in to IF
+    65              1                       1923     	if (!fifoIF.rst_n) begin
+    68              1                       8238     	else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                      8238     Count coming in to IF
+    69              1                       3970     		if	( ({fifoIF.wr_en, fifoIF.rd_en} == 2'b10) && !fifoIF.full) 
+    71              1                        646     		else if ( ({fifoIF.wr_en, fifoIF.rd_en} == 2'b01) && !fifoIF.empty)
+    73              1                        174             else if ( ({fifoIF.wr_en, fifoIF.rd_en} == 2'b11) && fifoIF.full)
+    75              1                        310             else if ( ({fifoIF.wr_en, fifoIF.rd_en} == 2'b11) && fifoIF.empty)
+                                            3138     All False Count
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                      5961     Count coming in to IF
+    80              1                        372     assign fifoIF.full = (count == FIFO_DEPTH)? 1 : 0;
+    80              2                       5589     assign fifoIF.full = (count == FIFO_DEPTH)? 1 : 0;
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    81                                      5961     Count coming in to IF
+    81              1                        981     assign fifoIF.empty = (count == 0)? 1 : 0;
+    81              2                       4980     assign fifoIF.empty = (count == 0)? 1 : 0;
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    82                                      5961     Count coming in to IF
+    82              1                        537     assign fifoIF.almostfull = (count == FIFO_DEPTH-1)? 1 : 0; 
+    82              2                       5424     assign fifoIF.almostfull = (count == FIFO_DEPTH-1)? 1 : 0; 
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    83                                      5961     Count coming in to IF
+    83              1                       1098     assign fifoIF.almostempty = (count == 1)? 1 : 0;
+    83              2                       4863     assign fifoIF.almostempty = (count == 1)? 1 : 0;
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      24        24         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /\top#DUT  --
+
+  File FIFO.sv
+----------------Focused Condition View-------------------
+Line       30 Item    1  (fifoIF.wr_en && (count < 8))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  fifoIF.wr_en         Y
+   (count < 8)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  fifoIF.wr_en_0        -                             
+  Row   2:          1  fifoIF.wr_en_1        (count < 8)                   
+  Row   3:          1  (count < 8)_0         fifoIF.wr_en                  
+  Row   4:          1  (count < 8)_1         fifoIF.wr_en                  
+
+----------------Focused Condition View-------------------
+Line       38 Item    1  (fifoIF.full && fifoIF.wr_en)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+   fifoIF.full         Y
+  fifoIF.wr_en         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  fifoIF.full_0         -                             
+  Row   2:          1  fifoIF.full_1         fifoIF.wr_en                  
+  Row   3:          1  fifoIF.wr_en_0        fifoIF.full                   
+  Row   4:          1  fifoIF.wr_en_1        fifoIF.full                   
+
+----------------Focused Condition View-------------------
+Line       51 Item    1  (fifoIF.rd_en && (count != 0))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  fifoIF.rd_en         Y
+  (count != 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  fifoIF.rd_en_0        -                             
+  Row   2:          1  fifoIF.rd_en_1        (count != 0)                  
+  Row   3:          1  (count != 0)_0        fifoIF.rd_en                  
+  Row   4:          1  (count != 0)_1        fifoIF.rd_en                  
+
+----------------Focused Condition View-------------------
+Line       57 Item    1  (fifoIF.empty && fifoIF.rd_en)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  fifoIF.empty         Y
+  fifoIF.rd_en         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  fifoIF.empty_0        -                             
+  Row   2:          1  fifoIF.empty_1        fifoIF.rd_en                  
+  Row   3:          1  fifoIF.rd_en_0        fifoIF.empty                  
+  Row   4:          1  fifoIF.rd_en_1        fifoIF.empty                  
+
+----------------Focused Condition View-------------------
+Line       69 Item    1  ((~fifoIF.rd_en && fifoIF.wr_en) && ~fifoIF.full)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  fifoIF.rd_en         Y
+  fifoIF.wr_en         Y
+   fifoIF.full         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  fifoIF.rd_en_0        (~fifoIF.full && fifoIF.wr_en)
+  Row   2:          1  fifoIF.rd_en_1        -                             
+  Row   3:          1  fifoIF.wr_en_0        ~fifoIF.rd_en                 
+  Row   4:          1  fifoIF.wr_en_1        (~fifoIF.full && ~fifoIF.rd_en)
+  Row   5:          1  fifoIF.full_0         (~fifoIF.rd_en && fifoIF.wr_en)
+  Row   6:          1  fifoIF.full_1         (~fifoIF.rd_en && fifoIF.wr_en)
+
+----------------Focused Condition View-------------------
+Line       71 Item    1  ((fifoIF.rd_en && ~fifoIF.wr_en) && ~fifoIF.empty)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  fifoIF.rd_en         Y
+  fifoIF.wr_en         Y
+  fifoIF.empty         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  fifoIF.rd_en_0        -                             
+  Row   2:          1  fifoIF.rd_en_1        (~fifoIF.empty && ~fifoIF.wr_en)
+  Row   3:          1  fifoIF.wr_en_0        (~fifoIF.empty && fifoIF.rd_en)
+  Row   4:          1  fifoIF.wr_en_1        fifoIF.rd_en                  
+  Row   5:          1  fifoIF.empty_0        (fifoIF.rd_en && ~fifoIF.wr_en)
+  Row   6:          1  fifoIF.empty_1        (fifoIF.rd_en && ~fifoIF.wr_en)
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  ((fifoIF.rd_en && fifoIF.wr_en) && fifoIF.full)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  fifoIF.rd_en         Y
+  fifoIF.wr_en         Y
+   fifoIF.full         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  fifoIF.rd_en_0        -                             
+  Row   2:          1  fifoIF.rd_en_1        (fifoIF.full && fifoIF.wr_en) 
+  Row   3:          1  fifoIF.wr_en_0        fifoIF.rd_en                  
+  Row   4:          1  fifoIF.wr_en_1        (fifoIF.full && fifoIF.rd_en) 
+  Row   5:          1  fifoIF.full_0         (fifoIF.rd_en && fifoIF.wr_en)
+  Row   6:          1  fifoIF.full_1         (fifoIF.rd_en && fifoIF.wr_en)
+
+----------------Focused Condition View-------------------
+Line       75 Item    1  ((fifoIF.rd_en && fifoIF.wr_en) && fifoIF.empty)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  fifoIF.rd_en         Y
+  fifoIF.wr_en         Y
+  fifoIF.empty         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  fifoIF.rd_en_0        -                             
+  Row   2:          1  fifoIF.rd_en_1        (fifoIF.empty && fifoIF.wr_en)
+  Row   3:          1  fifoIF.wr_en_0        fifoIF.rd_en                  
+  Row   4:          1  fifoIF.wr_en_1        (fifoIF.empty && fifoIF.rd_en)
+  Row   5:          1  fifoIF.empty_0        (fifoIF.rd_en && fifoIF.wr_en)
+  Row   6:          1  fifoIF.empty_1        (fifoIF.rd_en && fifoIF.wr_en)
+
+----------------Focused Condition View-------------------
+Line       80 Item    1  (count == 8)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (count == 8)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (count == 8)_0        -                             
+  Row   2:          1  (count == 8)_1        -                             
+
+----------------Focused Condition View-------------------
+Line       81 Item    1  (count == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (count == 0)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (count == 0)_0        -                             
+  Row   2:          1  (count == 0)_1        -                             
+
+----------------Focused Condition View-------------------
+Line       82 Item    1  (count == (8 - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+          Input Term   Covered  Reason for no coverage   Hint
+         -----------  --------  -----------------------  --------------
+  (count == (8 - 1))         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (count == (8 - 1))_0  -                             
+  Row   2:          1  (count == (8 - 1))_1  -                             
+
+----------------Focused Condition View-------------------
+Line       83 Item    1  (count == 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (count == 1)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (count == 1)_0        -                             
+  Row   2:          1  (count == 1)_1        -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      30        30         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /\top#DUT  --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File FIFO.sv
+    8                                                module FIFO(FIFO_if.DUT fifoIF);
+    9                                                parameter FIFO_WIDTH = 16;
+    10                                               parameter FIFO_DEPTH = 8;
+    11                                               // input [FIFO_WIDTH-1:0] fifoIF.data_in;
+    12                                               // input fifoIF.clk, fifoIF.rst_n, fifoIF.wr_en, fifoIF.rd_en;
+    13                                               // output reg [FIFO_WIDTH-1:0] fifoIF.data_out;
+    14                                               // output reg fifoIF.wr_ack, fifoIF.overflow;
+    15                                               // output fifoIF.full, fifoIF.empty, fifoIF.almostfull, fifoIF.almostempty, fifoIF.underflow;
+    16                                                
+    17                                               localparam max_fifo_addr = $clog2(FIFO_DEPTH);
+    18                                               
+    19                                               reg [FIFO_WIDTH-1:0] mem [FIFO_DEPTH-1:0];
+    20                                               
+    21                                               reg [max_fifo_addr-1:0] wr_ptr, rd_ptr;
+    22                                               reg [max_fifo_addr:0] count;
+    23                                               
+    24              1                      11088     always @(posedge fifoIF.clk or negedge fifoIF.rst_n) begin
+    25                                               	if (!fifoIF.rst_n) begin
+    26              1                       1970     		wr_ptr <= 0;
+    27              1                       1970             fifoIF.wr_ack <= 0; 
+    28              1                       1970             fifoIF.overflow <= 0;
+    29                                               	end
+    30                                               	else if (fifoIF.wr_en && count < FIFO_DEPTH) begin
+    31              1                       5677     		mem[wr_ptr] <= fifoIF.data_in;
+    32              1                       5677     		fifoIF.wr_ack <= 1;
+    33              1                       5677     		wr_ptr <= wr_ptr + 1;
+    34              1                       5677             fifoIF.overflow <= 0;
+    35                                               	end
+    36                                               	else begin 
+    37              1                       3441     		fifoIF.wr_ack <= 0; 
+    38                                               		if (fifoIF.full && fifoIF.wr_en)
+    39              1                        645     			fifoIF.overflow <= 1;
+    40                                               		else
+    41              1                       2796     			fifoIF.overflow <= 0;
+    42                                               	end
+    43                                               end
+    44                                               
+    45              1                      11088     always @(posedge fifoIF.clk or negedge fifoIF.rst_n) begin
+    46                                                   if (!fifoIF.rst_n) begin
+    47              1                       1970             rd_ptr <= 0;
+    48              1                       1970             fifoIF.data_out <= 0;
+    49              1                       1970             fifoIF.underflow <= 0;
+    50                                               	end
+    51                                               	else if (fifoIF.rd_en && count != 0) begin
+    52              1                       2217             fifoIF.data_out <= mem[rd_ptr];
+    53              1                       2217     		rd_ptr <= rd_ptr + 1;
+    54              1                       2217             fifoIF.underflow <= 0;
+    55                                               	end
+    56                                                   else begin 
+    57                                                       if (fifoIF.empty && fifoIF.rd_en)
+    58              1                        468                 fifoIF.underflow <= 1;
+    59                                                       else
+    60              1                       6433                 fifoIF.underflow <= 0;
+    61                                                   end
+    62                                               end
+    63                                               
+    64              1                      10161     always @(posedge fifoIF.clk or negedge fifoIF.rst_n) begin
+    65                                               	if (!fifoIF.rst_n) begin
+    66              1                       1923     		count <= 0;
+    67                                               	end
+    68                                               	else begin
+    69                                               		if	( ({fifoIF.wr_en, fifoIF.rd_en} == 2'b10) && !fifoIF.full) 
+    70              1                       3970     			count <= count + 1;
+    71                                               		else if ( ({fifoIF.wr_en, fifoIF.rd_en} == 2'b01) && !fifoIF.empty)
+    72              1                        646     			count <= count - 1;
+    73                                                       else if ( ({fifoIF.wr_en, fifoIF.rd_en} == 2'b11) && fifoIF.full)
+    74              1                        174     			count <= count - 1;
+    75                                                       else if ( ({fifoIF.wr_en, fifoIF.rd_en} == 2'b11) && fifoIF.empty)
+    76              1                        310     			count <= count + 1;
+    77                                               	end
+    78                                               end
+    79                                               
+    80              1                       5962     assign fifoIF.full = (count == FIFO_DEPTH)? 1 : 0;
+    81              1                       5962     assign fifoIF.empty = (count == 0)? 1 : 0;
+    82              1                       5962     assign fifoIF.almostfull = (count == FIFO_DEPTH-1)? 1 : 0; 
+    83              1                       5962     assign fifoIF.almostempty = (count == 1)? 1 : 0;
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         20        20         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /\top#DUT  --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                        count[3-0]           1           1      100.00 
+                                       rd_ptr[2-0]           1           1      100.00 
+                                       wr_ptr[2-0]           1           1      100.00 
+
+Total Node Count     =         10 
+Toggled Node Count   =         10 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (20 of 20 bins)
+
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\top#DUT /SVA/cover__almostempty_now_Assert 
+                                         FIFO_sva Verilog  SVA  FIFO_sva.sv(190)1579 Covered   
+/\top#DUT /SVA/cover__almostfull_now_Assert 
+                                         FIFO_sva Verilog  SVA  FIFO_sva.sv(180) 814 Covered   
+/\top#DUT /SVA/cover__empty_now_Assert   FIFO_sva Verilog  SVA  FIFO_sva.sv(170)1498 Covered   
+/\top#DUT /SVA/cover__full_now_Assert    FIFO_sva Verilog  SVA  FIFO_sva.sv(160) 940 Covered   
+/\top#DUT /SVA/cover__ack_now_Assert     FIFO_sva Verilog  SVA  FIFO_sva.sv(150)5078 Covered   
+/\top#DUT /SVA/cover__of_now_Assert      FIFO_sva Verilog  SVA  FIFO_sva.sv(140) 584 Covered   
+/\top#DUT /SVA/cover__uf_now_Assert      FIFO_sva Verilog  SVA  FIFO_sva.sv(130) 416 Covered   
+/\top#DUT /SVA/cover__flags_now_Assert   FIFO_sva Verilog  SVA  FIFO_sva.sv(120)9118 Covered   
+/\top#DUT /SVA/cover__almostfull_Assert  FIFO_sva Verilog  SVA  FIFO_sva.sv(110) 239 Covered   
+/\top#DUT /SVA/cover__almostempty_Assert FIFO_sva Verilog  SVA  FIFO_sva.sv(100) 885 Covered   
+/\top#DUT /SVA/cover__full_Assert        FIFO_sva Verilog  SVA  FIFO_sva.sv(90)  323 Covered   
+/\top#DUT /SVA/cover__empty_Assert       FIFO_sva Verilog  SVA  FIFO_sva.sv(80)  109 Covered   
+/\top#DUT /SVA/cover__underFLow_Assert   FIFO_sva Verilog  SVA  FIFO_sva.sv(70)  416 Covered   
+/\top#DUT /SVA/cover__overFLow_Assert    FIFO_sva Verilog  SVA  FIFO_sva.sv(60)  584 Covered   
+/\top#DUT /SVA/cover__ack_Assert         FIFO_sva Verilog  SVA  FIFO_sva.sv(50) 5078 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 15
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\top#DUT /SVA/assert__almostempty_now_Assert
+                     FIFO_sva.sv(187)                   0          1
+/\top#DUT /SVA/assert__almostfull_now_Assert
+                     FIFO_sva.sv(177)                   0          1
+/\top#DUT /SVA/assert__empty_now_Assert
+                     FIFO_sva.sv(167)                   0          1
+/\top#DUT /SVA/assert__full_now_Assert
+                     FIFO_sva.sv(157)                   0          1
+/\top#DUT /SVA/assert__ack_now_Assert
+                     FIFO_sva.sv(147)                   0          1
+/\top#DUT /SVA/assert__of_now_Assert
+                     FIFO_sva.sv(137)                   0          1
+/\top#DUT /SVA/assert__uf_now_Assert
+                     FIFO_sva.sv(127)                   0          1
+/\top#DUT /SVA/assert__flags_now_Assert
+                     FIFO_sva.sv(117)                   0          1
+/\top#DUT /SVA/assert__almostfull_Assert
+                     FIFO_sva.sv(107)                   0          1
+/\top#DUT /SVA/assert__almostempty_Assert
+                     FIFO_sva.sv(97)                    0          1
+/\top#DUT /SVA/assert__full_Assert
+                     FIFO_sva.sv(87)                    0          1
+/\top#DUT /SVA/assert__empty_Assert
+                     FIFO_sva.sv(77)                    0          1
+/\top#DUT /SVA/assert__underFLow_Assert
+                     FIFO_sva.sv(67)                    0          1
+/\top#DUT /SVA/assert__overFLow_Assert
+                     FIFO_sva.sv(57)                    0          1
+/\top#DUT /SVA/assert__ack_Assert
+                     FIFO_sva.sv(47)                    0          1
+/\top#DUT /SVA/assert_data_out
+                     FIFO_sva.sv(16)                    0          1
+/\top#DUT /SVA/assert_wr_ack
+                     FIFO_sva.sv(19)                    0          1
+/\top#DUT /SVA/assert_overflow
+                     FIFO_sva.sv(22)                    0          1
+/\top#DUT /SVA/assert_full
+                     FIFO_sva.sv(25)                    0          1
+/\top#DUT /SVA/assert_empty
+                     FIFO_sva.sv(28)                    0          1
+/\top#DUT /SVA/assert_almostfull
+                     FIFO_sva.sv(31)                    0          1
+/\top#DUT /SVA/assert_almostempty
+                     FIFO_sva.sv(34)                    0          1
+/\top#DUT /SVA/assert_underflow
+                     FIFO_sva.sv(37)                    0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+

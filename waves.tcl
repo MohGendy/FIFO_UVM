@@ -1,0 +1,9 @@
+add wave -divider "DUT"
+add wave /top/DUT/fifoIF/clk
+add wave -color Gold /top/DUT/fifoIF/data_in /top/DUT/fifoIF/rst_n /top/DUT/fifoIF/wr_en /top/DUT/fifoIF/rd_en
+add wave -color Magenta /top/DUT/fifoIF/data_out /top/DUT/fifoIF/wr_ack /top/DUT/fifoIF/overflow /top/DUT/fifoIF/full /top/DUT/fifoIF/empty /top/DUT/fifoIF/almostfull /top/DUT/fifoIF/almostempty /top/DUT/fifoIF/underflow
+add wave -color Cyan /top/DUT/wr_ptr /top/DUT/rd_ptr /top/DUT/count
+add wave -divider "Assertions"
+add wave -group "Assertions" /top/DUT/SVA/assert_data_out /top/DUT/SVA/assert_wr_ack /top/DUT/SVA/assert_overflow /top/DUT/SVA/assert_full /top/DUT/SVA/assert_empty /top/DUT/SVA/assert_almostfull /top/DUT/SVA/assert_almostempty /top/DUT/SVA/assert_underflow /top/DUT/SVA/assert__ack_Assert /top/DUT/SVA/assert__overFLow_Assert /top/DUT/SVA/assert__underFLow_Assert /top/DUT/SVA/assert__empty_Assert /top/DUT/SVA/assert__full_Assert /top/DUT/SVA/assert__almostempty_Assert /top/DUT/SVA/assert__almostfull_Assert /top/DUT/SVA/assert__flags_now_Assert /top/DUT/SVA/assert__uf_now_Assert /top/DUT/SVA/assert__of_now_Assert /top/DUT/SVA/assert__ack_now_Assert /top/DUT/SVA/assert__full_now_Assert /top/DUT/SVA/assert__empty_now_Assert /top/DUT/SVA/assert__almostfull_now_Assert /top/DUT/SVA/assert__almostempty_now_Assert
+add wave -divider "Cover Assertions"
+add wave -group "Cover Assertions" /top/DUT/SVA/cover__ack_Assert /top/DUT/SVA/cover__overFLow_Assert /top/DUT/SVA/cover__underFLow_Assert /top/DUT/SVA/cover__empty_Assert /top/DUT/SVA/cover__full_Assert /top/DUT/SVA/cover__almostempty_Assert /top/DUT/SVA/cover__almostfull_Assert /top/DUT/SVA/cover__flags_now_Assert /top/DUT/SVA/cover__uf_now_Assert /top/DUT/SVA/cover__of_now_Assert /top/DUT/SVA/cover__ack_now_Assert /top/DUT/SVA/cover__full_now_Assert /top/DUT/SVA/cover__empty_now_Assert /top/DUT/SVA/cover__almostfull_now_Assert /top/DUT/SVA/cover__almostempty_now_Assert
